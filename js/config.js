@@ -8,5 +8,5 @@ const CONFIG = {
 
   // Paste the Google Apps Script "Web app URL" here (see README step 1).
   // Leave empty ('') and the forms still work — staff can only "Save PDF".
-  SUBMIT_URL: '',
+  SUBMIT_URL: 'https://script.google.com/macros/s/AKfycbzOFRuZ6J3KrbC0YjXx2R4lkAdYbJnY__v_GyL3XGkP3U5Cd28KvVSasVNxYr04s-ps/exec',
 };
