@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SPACElogic Site Forms</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="app">
+  <header class="topbar home">
+    <div>
+      <div class="brand">SPACElogic</div>
+      <h1>Daily Site Forms</h1>
+    </div>
+  </header>
+
+  <main>
+    <a class="menu-card" href="toolbox.html">
+      <span class="menu-icon">🦺</span>
+      <span>
+        <b>Toolbox Briefing / Meeting</b>
+        <small>Safety topics, points discussed &amp; worker attendance signatures</small>
+      </span>
+    </a>
+    <a class="menu-card" href="ehs.html">
+      <span class="menu-icon">✅</span>
+      <span>
+        <b>Daily EHS Inspection Checklist</b>
+        <small>31-point site inspection with Yes / No / NA</small>
+      </span>
+    </a>
+    <p class="hint center" id="today"></p>
+    <p class="hint center">Tip: add this page to your phone's home screen for one-tap access.</p>
+  </main>
+</div>
+<script>
+  document.getElementById('today').textContent =
+    new Date().toLocaleDateString('en-SG', { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' });
+</script>
+</body>
+</html>

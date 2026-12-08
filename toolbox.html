@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Toolbox Briefing – SPACElogic</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="app">
+  <header class="topbar">
+    <a href="index.html" class="back">‹ Home</a>
+    <div>
+      <div class="brand">SPACElogic</div>
+      <h1>Toolbox Briefing / Meeting</h1>
+    </div>
+  </header>
+
+  <main>
+    <div id="success" class="success" hidden></div>
+
+    <section class="card">
+      <h2>1. Meeting details</h2>
+      <label>Project <input data-field="project"></label>
+      <div class="grid2">
+        <label>Company <input data-field="company"></label>
+        <label>Date <input type="date" data-field="date"></label>
+      </div>
+      <label>Conducted by <input data-field="conductedBy" placeholder="Supervisor name"></label>
+      <div class="grid2">
+        <label>Time started
+          <span class="with-btn"><input type="time" data-field="timeStarted"><button type="button" class="btn small" data-now="timeStarted">Now</button></span>
+        </label>
+        <label>Time ended
+          <span class="with-btn"><input type="time" data-field="timeEnded"><button type="button" class="btn small" data-now="timeEnded">Now</button></span>
+        </label>
+      </div>
+      <div class="field">
+        <span class="label">Signature (conducted by)</span>
+        <div id="conductorSig"></div>
+      </div>
+    </section>
+
+    <section class="card">
+      <div class="card-head">
+        <h2>2. Subjects discussed</h2>
+        <button type="button" id="tickAll" class="btn small">Tick all</button>
+      </div>
+      <p class="hint">Tap ✓ if discussed, NA if not applicable. Tap again to clear.</p>
+      <div id="subjects"></div>
+    </section>
+
+    <section class="card">
+      <h2>3. Elaborated on point(s)</h2>
+      <div id="points"></div>
+      <button type="button" id="addPoint" class="btn">+ Add point</button>
+    </section>
+
+    <section class="card">
+      <div class="card-head">
+        <h2>4. Attendance record</h2>
+        <span id="attCount" class="pill"></span>
+      </div>
+      <button type="button" id="copyWorkers" class="btn">Copy worker names from last meeting</button>
+      <div id="attendance"></div>
+      <button type="button" id="addWorker" class="btn">+ Add worker</button>
+    </section>
+
+    <div id="errors" class="errors" hidden></div>
+  </main>
+
+  <footer class="actions">
+    <button type="button" id="btnClear" class="btn ghost">Clear</button>
+    <button type="button" id="btnPdf" class="btn">Preview</button>
+    <button type="button" id="btnSubmit" class="btn primary">Submit</button>
+  </footer>
+</div>
+
+<div id="print-area"></div>
+
+<script src="js/config.js"></script>
+<script src="js/checklists.js"></script>
+<script src="js/print.js"></script>
+<script src="js/common.js"></script>
+<script src="js/toolbox.js"></script>
+</body>
+</html>

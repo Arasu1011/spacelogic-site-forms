@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Daily EHS Inspection – SPACElogic</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="app">
+  <header class="topbar">
+    <a href="index.html" class="back">‹ Home</a>
+    <div>
+      <div class="brand">SPACElogic</div>
+      <h1>Daily EHS Inspection Checklist</h1>
+    </div>
+  </header>
+
+  <main>
+    <div id="success" class="success" hidden></div>
+
+    <section class="card">
+      <h2>1. Details</h2>
+      <label>Project <input data-field="project"></label>
+      <label>Date <input type="date" data-field="date"></label>
+    </section>
+
+    <section class="card">
+      <div class="card-head">
+        <h2>2. Observations</h2>
+        <span id="progress" class="pill"></span>
+      </div>
+      <p class="hint">Answer every item. A comment is required when you choose <b>No</b>.</p>
+      <button type="button" id="allYes" class="btn small">Mark unanswered as Yes</button>
+      <div id="items"></div>
+    </section>
+
+    <section class="card">
+      <h2>3. Prepared by (Site Sup / WSHC)</h2>
+      <div class="grid2">
+        <label>Name <input data-person="preparedBy.name"></label>
+        <label>Designation <input data-person="preparedBy.designation"></label>
+      </div>
+      <label>Date <input type="date" data-person="preparedBy.date"></label>
+      <div id="preparedSig"></div>
+    </section>
+
+    <section class="card">
+      <h2>4. Acknowledged by (Project Manager / QEHS)</h2>
+      <p class="hint">Optional — can be left blank if the PM signs later.</p>
+      <div class="grid2">
+        <label>Name <input data-person="acknowledgedBy.name"></label>
+        <label>Designation <input data-person="acknowledgedBy.designation"></label>
+      </div>
+      <label>Date <input type="date" data-person="acknowledgedBy.date"></label>
+      <div id="ackSig"></div>
+    </section>
+
+    <div id="errors" class="errors" hidden></div>
+  </main>
+
+  <footer class="actions">
+    <button type="button" id="btnClear" class="btn ghost">Clear</button>
+    <button type="button" id="btnPdf" class="btn">Preview</button>
+    <button type="button" id="btnSubmit" class="btn primary">Submit</button>
+  </footer>
+</div>
+
+<div id="print-area"></div>
+
+<script src="js/config.js"></script>
+<script src="js/checklists.js"></script>
+<script src="js/print.js"></script>
+<script src="js/common.js"></script>
+<script src="js/ehs.js"></script>
+</body>
+</html>
