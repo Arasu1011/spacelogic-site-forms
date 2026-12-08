@@ -78,7 +78,7 @@ function buildToolboxSheet(d) {
 
   const page1 = `
   <div class="ps-page">
-    <div class="ps-brand">SPACElogic</div>
+    <div class="ps-brand">ARASUTECH</div>
     <div class="ps-title">TOOLBOX BRIEFING / MEETING</div>
     <table class="ps-table">
       <tr><td style="width:62%">Project : <span class="ps-fill">${esc(d.project)}</span></td>
@@ -114,7 +114,7 @@ function buildToolboxSheet(d) {
     }
     return `
     <div class="ps-page">
-      <div class="ps-brand">SPACElogic</div>
+      <div class="ps-brand">ARASUTECH</div>
       <div class="ps-subtitle">ATTENDANCE RECORD &nbsp; <span style="font-weight:normal">(${formatDate(d.date)})</span></div>
       <table class="ps-table">
         <tr><th class="ps-no">S/No.</th><th>Name of Site Staff</th><th style="width:24%">NRIC/WP/PP No.</th><th style="width:22%">Signature</th></tr>
@@ -152,7 +152,7 @@ function buildEhsSheet(d) {
 
   return `
   <div class="ps-page">
-    <div class="ps-brand">SPACElogic</div>
+    <div class="ps-brand">ARASUTECH</div>
     <div class="ps-title">Daily EHS Inspection Checklist</div>
     <table class="ps-table">
       <tr><td>Project: <span class="ps-fill">${esc(d.project)}</span></td>
@@ -162,7 +162,7 @@ function buildEhsSheet(d) {
     ${pageFooter(EHS_DOC_CODE, 1, 2)}
   </div>
   <div class="ps-page">
-    <div class="ps-brand">SPACElogic</div>
+    <div class="ps-brand">ARASUTECH</div>
     <table class="ps-table">${head}${d.items.slice(ITEMS_ON_PAGE_1).map(row).join('')}</table>
     ${person('Prepared By (Site Sup / WSHC)', d.preparedBy)}
     ${person('Acknowledged By (Project Manager / QEHS)', d.acknowledgedBy)}

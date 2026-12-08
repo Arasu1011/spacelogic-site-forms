@@ -1,4 +1,4 @@
-# SPACElogic Daily Site Forms
+# ARASUTECH Daily Site Forms
 
 Online version of the paper forms:
 
@@ -33,7 +33,7 @@ No build step, no libraries — plain HTML/CSS/JS.
 
 ## Step 1 — Set up Google Sheet saving (10 min, free)
 
-1. Go to <https://sheets.new> and name the sheet **SPACElogic Site Forms**.
+1. Go to <https://sheets.new> and name the sheet **ARASUTECH Site Forms**.
 2. Menu **Extensions → Apps Script**. Delete the sample code, paste all of `google-apps-script/Code.gs`.
 3. Change `ACCESS_PIN = '1234'` to your own PIN. Click **Save**.
 4. ⚙ **Project Settings** → Time zone → **(GMT+08:00) Singapore**.
@@ -73,7 +73,7 @@ No build step, no libraries — plain HTML/CSS/JS.
 
 ## Where the records go
 - Google Sheet tabs **Toolbox Meetings** and **EHS Inspections** — one row per submission.
-- Google Drive → **SPACElogic Site Forms / Toolbox Meetings / 2026-12-08 0915 National Museum…**
+- Google Drive → **ARASUTECH Site Forms / Toolbox Meetings / 2026-12-08 0915 National Museum…**
   containing the PDF and each signature as an image. The PDF link is also in the sheet row.
 
 ## Daily summary email
